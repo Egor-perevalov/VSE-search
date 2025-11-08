@@ -1,0 +1,136 @@
+<!DOCTYPE html><html lang="ru"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta property="og:image" content="https://i.postimg.cc/tYPj0BJP/IMG-20250927-175222-767.jpg">
+    <link rel="icon" href="https://i.postimg.cc/tYPj0BJP/IMG-20250927-175222-767.jpg" type="image/x-icon">
+    <title>VSE</title>
+    <style>
+        a {
+            color: blue;
+            margin-right: 1%;
+        }
+        #h {
+            font-family: "Courier New";
+            color: blue;
+            text-align: center;
+            margin-top: 20%;
+            font-size: 400%;
+        }
+      center {
+        text-align: center; /* на всякий случай */
+      }
+    </style>
+<style>/* Общие стили для сайта */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+}
+/* Ссылки в поисковике */
+.a {
+  background: white;
+  border: solid #ddd 1px;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 1%;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  display: block;
+}
+footer {
+  text-align: center;
+  color: gray;
+}
+#main {
+  margin-top: 5%;
+}
+#pd {
+    display: block;
+    margin: 0 auto;
+    max-width: 100%;
+    margin-bottom: -15%;
+    margin-botom: 5%;
+}
+/*
+
+
+
+
+
+
+
+
+
+
+
+*/</style></head>
+<body>
+    <nav>
+        <a href="https://app.api.coursme.com/client/sandbox/run/951c9e99-594a-40a3-ad19-7455a150db17/">Vision News</a>
+        <a href="https://www.openstreetmap.org/">OpenStreetMap</a>
+        <a href="https://app.api.coursme.com/client/sandbox/run/bf87a94e-9e94-4c92-b33e-f7ca9e709e4c">Контакты</a>
+        <a href="https://t.me/Htmlhtmljs">Донат</a>
+    </nav>
+  <img id="pd" src="https://i.postimg.cc/S20ZVsXg/images-4.jpg" alt="Фотка дня">
+    <h1 id="h">VSE</h1>
+    <input id="text" type="text" placeholder="Поиск..." size="42">
+    <button onclick="sp('text')">Q</button>
+  <div id="main"></div>
+  <footer>© Vision, 2025.</footer>
+
+
+<script>const db = {
+    "google": "https://google.com",
+    "python": "https://python.org",
+  'twpk': 'https://twpk.com', 'fpyd': 'https://fpyd.com', 'asu': 'https://asu.com', 'gli': 'https://gli.com', 'wmbe': 'https://wmbe.com', 'tvry': 'https://tvry.com', 'mn': 'https://mn.com', 'kx': 'https://kx.com', 'aebc': 'https://aebc.com',
+  'phei': 'https://phei.com', 'nhni': 'https://nhni.com', 'eenee': 'https://eenee.com', 'xc': 'https://xc.com', 'lq': 'https://lq.com', 'dh': 'https://dh.com', 'hl': 'https://hl.com',
+  'mjr': 'https://mjr.com', 'ef': 'https://ef.com', 'bd': 'https://bd.com', 'wvr': 'https://wvr.com', 'ecvb': 'https://ecvb.com', 'la': 'https://la.com',
+'zk': 'https://zk.com', 'hbd': 'https://hbd.com', 'imyu': 'https://imyu.com', 'kmng': 'https://kmng.com', 'coil': 'https://coil.com', 'si': 'https://si.com', 'wy': 'https://wy.com', 'ma': 'https://ma.com',
+'mylq': 'https://mylq.com', 'ph': 'https://ph.com', 'piuz': 'https://piuz.com', 'yff': 'https://yff.com', 'cnye': 'https://cnye.com', 'ww': 'https://ww.com', 'vtq': 'https://vtq.com', 'eghg': 'https://eghg.com',
+};
+function search(response, dictionary) {
+    let res = "";
+    const wordList = response.split(/\s+/);
+    wordList.forEach(word => {
+        if (dictionary.hasOwnProperty(word)) {
+            res += `<a class="a" href="${dictionary[word]}">${word} - ${dictionary[word]}</a><br>\n`;
+        }
+    });
+    return res;
+}
+function si(id) {
+  text = document.getElementById(id).value.trim().toLowerCase();
+  res = search (text, db);
+  if(res) {
+  return res;
+  }
+  else{
+    return "<center>Ничего не найдено.</center>"
+  }
+}
+function sp(id) {
+  res = si(id);
+  document.getElementById("main").innerHTML = res;
+}
+/*
+
+
+
+
+
+
+
+
+
+
+
+*/</script></body></html><!-- 
+
+
+
+
+
+
+
+
+
+
+ -->
